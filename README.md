@@ -7,7 +7,7 @@ An end-to-end Machine Learning solution designed to predict the total cost of fo
 ## 📥 Clone This Repository
 
 ```bash
-git clone https://github.com/Kaushik4636/Food-Bill-Predictor.git
+git clone https://github.com/subbannagaribhagyamma2004-a11y/Food-Bill-Predictor.git
 cd Food-Bill-Predictor
 ```
 
@@ -67,5 +67,5 @@ The primary objective of this project was to handle a dataset containing inconsi
 
 ## 👤 Author
 
-**Kaushik**
-*Data Science Intern | B.Tech IT*
+**Bhagyamma**
+*Data Science Intern | B.Tech ECE*
